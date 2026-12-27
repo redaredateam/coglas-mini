@@ -77,7 +77,7 @@ For production, use Atlas backups, HTTPS, and a durable session store if you run
 ## Project structure
 
 - `frontend/` — browser interface
-- `backend/server.js/index.js` — Express API and static frontend server
-- `backend/server.js/index.test.js` — backend integration tests
+- `backend/src/index.js` — Express API and static frontend server
+- `backend/src/index.test.js` — backend integration tests
 - `backend/data/warehouse.json` — local-only development data; excluded from Git
 - `.github/workflows/test.yml` — runs backend tests on pushes and pull requests
